@@ -53,7 +53,7 @@ python3 release/verify.py                           # checks every file (see bel
 | `data-e4.tar.xz` | E4: deeper throttling at a 60 C firmware limit, with the pilots at 60 and 65 C. |
 | `data-e5a.tar.xz` | E5a: CPU isolation on the RT kernel, with pilots. |
 | `data-x86.tar.xz` | The x86 replication E1 and its setup, final check and kexec start records. |
-| `data-baseline-pilots.tar.xz` | The baseline noise block and the other pilots (cooling, freeze, handshake, HAT, profiles, stress, temperature limit, QoS sweep). |
+| `data-baseline-pilots.tar.xz` | The baseline noise block and the other pilots (cooling, freeze, handshake, HAT, preheat, profiles, stress, temperature limit, QoS sweep). |
 | `data-diagnostics.tar.xz` | Diagnostics: fan calibration and levels, the SSH-stall and travel checks, UPS HAT records, the recovery-stick records. |
 
 `release/verify.py` checks every file against `SHA256SUMS-release.txt`, every file that is not
@@ -109,9 +109,15 @@ in `docs/regeneration-check.md`, with the run times on the author's laptop.
 
 Figures: `python3 analysis/figures.py --out <dir>` (add `--style ieee` for the IEEE layout).
 
-Tests: `for t in analysis/test_*.py harness/tests/test_*.py; do python3 "$t" || echo "FAIL $t"; done`.
-The shell tests in `harness/tests/` and `harness/x86/tests/` need the Pi or ROS 2 environments
-they describe.
+Tests run on Linux without the Pi (the regeneration check ran all of them in WSL):
+
+```sh
+for t in analysis/test_*.py harness/tests/test_*.py; do python3 "$t" || echo "FAIL $t"; done
+for t in harness/tests/test-*.sh; do bash "$t" || echo "FAIL $t"; done
+```
+
+`harness/x86/tests/test-x86.sh` also needs root, stress-ng, cyclictest and the ROS 2 loop built in
+WSL (see its header).
 
 ## Kernels
 

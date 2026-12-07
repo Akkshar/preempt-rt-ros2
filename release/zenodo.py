@@ -30,6 +30,7 @@ import subprocess
 import sys
 import tarfile
 import time
+import zipfile
 from datetime import datetime
 from pathlib import Path
 
@@ -54,7 +55,7 @@ DESCRIPTION = {
     "e5a": "E5a: CPU isolation on the RT kernel, with pilots.",
     "x86": "The x86 replication E1 and its setup, final check and kexec start records.",
     "baseline-pilots": "The baseline noise block and the other pilots (cooling, freeze, handshake, HAT, "
-                       "profiles, stress, temperature limit, QoS sweep).",
+                       "preheat, profiles, stress, temperature limit, QoS sweep).",
     "diagnostics": "Diagnostics: fan calibration and levels, the SSH-stall and travel checks, UPS HAT "
                    "records, the recovery-stick records.",
 }
@@ -288,8 +289,24 @@ def cmd_package(a) -> int:
     if status.strip():
         sys.exit("export has uncommitted changes; commit them first")
     zipname = "preempt-rt-ros2.zip"
-    subprocess.run(["git", "-C", str(export), "-c", "core.autocrlf=false", "archive", "--format=zip",
-                    "--prefix=preempt-rt-ros2/", "-o", str(out / zipname), "HEAD"], check=True)
+    # core.eol=lf as well: with "* text=auto", git archive on Windows would otherwise write CRLF
+    subprocess.run(["git", "-C", str(export), "-c", "core.autocrlf=false", "-c", "core.eol=lf", "archive",
+                    "--format=zip", "--prefix=preempt-rt-ros2/", "-o", str(out / zipname), "HEAD"], check=True)
+    # every member must be byte-identical to its git blob (what GitHub serves)
+    blobs = {}
+    for line in subprocess.run(["git", "-C", str(export), "ls-tree", "-r", "HEAD"], check=True,
+                               capture_output=True, text=True).stdout.splitlines():
+        entry, path = line.split("\t", 1)
+        blobs["preempt-rt-ros2/" + path] = entry.split()[2]
+    with zipfile.ZipFile(out / zipname) as zf:
+        members = [m for m in zf.infolist() if not m.is_dir()]
+        for m in members:
+            data = zf.read(m)
+            if hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest() != blobs.get(m.filename):
+                sys.exit(f"zip member differs from its git blob: {m.filename}")
+    if len(members) != len(blobs):
+        sys.exit(f"zip has {len(members)} files, HEAD has {len(blobs)}")
+    print(f"zip: {len(members)} files, each identical to its git blob", flush=True)
     for name in ("SHA256SUMS-release.txt", "REDACTIONS.tsv", "EXCLUDED.tsv", "LICENSE-data"):
         shutil.copyfile(export / name, out / name)
     shutil.copyfile(export / "release" / "verify.py", out / "verify.py")

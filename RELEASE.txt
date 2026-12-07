@@ -8,12 +8,12 @@ built by: release/export.py (Python 3.12.10)
 files from the commit: repo 415, raw 10074, left out 242
 redacted files: 337
 added from the working tree (not yet in the source commit):
-  0180fe81cab0b34bbfea3b053de4f40141f32cdfe3ab8bbb22e7e9a6e4e3ee75  release/export.py
+  999d9d87b518102bab810475837f5d653b9cfb59a30ff4592652c5b99ad2f744  release/export.py
   01f4386ab1acd3334013c58d6a54dc21c6b2ea9734362a2d403a88e0bf413526  release/fresh_history.py
   b1cb2d50a797a6e1f1e67d6b201639f48d41c6877982e300b5f1ab688c701ec5  release/privacy_scan.py
   d3881b544a5ed04260a400abcf6b5091a7c53b30f871725cd6a1bd193db076df  release/regen_check.py
   109c7e77ba56b7d0a7c97eb31540aa438c481fd75154c50a67fee0d2d8701b15  release/verify.py
-  33bb21ec23af2ea4a24a3adc87935606f4f5cd2eb11dda3b056967687c149ab4  release/zenodo.py
+  2a2e4b35a46dc7efa53fa2c9189d3fb9c0f8a366f162b47a8c788030178354e1  release/zenodo.py
 generated: README.md LICENSE LICENSE-data CITATION.cff requirements.txt RELEASE.txt
   REDACTIONS.tsv EXCLUDED.tsv SHA256SUMS-release.txt docs/REDACTION.md docs/provenance.md
   docs/regeneration-check.md (written by release/regen_check.py)
