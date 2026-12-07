@@ -1,0 +1,58 @@
+question,metric,A,B,A_median,A_ci,B_median,B_ci,B_minus_A,threshold,cis_overlap,outcome,n_A,n_B
+E4,ct_p99.99_us,voluntary-60,preempt-60,177.0,167.0-191.0,161.0,149.0-174.0,-16.0,8.700000000000001,True,no detectable difference,10,10
+campaign cooled,ct_p99.99_us,voluntary-cooled,preempt-cooled,179.0,173.5-185.5,170.0,166.0-178.0,-9.0,8.700000000000001,True,no detectable difference,20,20
+campaign throttled 70,ct_p99.99_us,voluntary-throttled,preempt-throttled,185.0,180.0-198.5,177.0,171.0-182.5,-8.0,8.700000000000001,True,no detectable difference,20,20
+E4,ros_wake_us_p99.9,voluntary-60,preempt-60,88.4915,87.80250000000001-97.57,80.655,77.1985-86.9325,-7.836500000000001,7.3065,False,B better,10,10
+campaign cooled,ros_wake_us_p99.9,voluntary-cooled,preempt-cooled,91.4555,89.8295-93.73400000000001,79.69149999999999,78.37100000000001-81.501,-11.76400000000001,7.3065,False,B better,20,20
+campaign throttled 70,ros_wake_us_p99.9,voluntary-throttled,preempt-throttled,88.8775,87.8835-91.093,80.46350000000001,78.939-81.241,-8.413999999999987,7.3065,False,B better,20,20
+E4,la_absjitter_us_p99.9,voluntary-60,preempt-60,104.5,103.25-118.0,97.0,93.0-102.25,-7.5,8.700000000000001,False,no detectable difference,10,10
+campaign cooled,la_absjitter_us_p99.9,voluntary-cooled,preempt-cooled,109.25,107.25-110.75,99.25,97.75-100.75,-10.0,8.700000000000001,False,B better,20,20
+campaign throttled 70,la_absjitter_us_p99.9,voluntary-throttled,preempt-throttled,105.0,103.5-107.75,98.5,96.5-100.5,-6.5,8.700000000000001,False,no detectable difference,20,20
+E4 throughput,bogo_s_cpu_p1,voluntary-60,preempt-60,85.33500000000001,84.195-85.72,84.42,83.25999999999999-85.17,-0.9150000000000063,11.929,True,no detectable difference,10,10
+E4 throughput,bogo_s_vm_p1,voluntary-60,preempt-60,24543.845,23788.815000000002-24669.08,24302.61,23574.565000000002-24674.93,-241.23500000000058,2675.5965,True,no detectable difference,10,10
+E4 throughput,bogo_s_iomix_p1,voluntary-60,preempt-60,941.78,922.63-953.76,937.1949999999999,930.51-947.52,-4.585000000000036,101.43,True,no detectable difference,10,10
+E4 throughput,bogo_s_cpu_p2,voluntary-60,preempt-60,60.144999999999996,59.725-61.31,60.53,58.36-62.205,0.3850000000000051,8.42,True,no detectable difference,10,10
+E4 throughput,bogo_s_vm_p2,voluntary-60,preempt-60,17348.355,16950.75-17682.165,17562.684999999998,17160.16-18187.18,214.3299999999981,2149.8160000000003,True,no detectable difference,10,10
+E4 throughput,bogo_s_iomix_p2,voluntary-60,preempt-60,842.905,832.38-856.85,838.395,826.9-845.23,-4.509999999999991,58.5985,True,no detectable difference,10,10
+E4,ct_p99.99_us,voluntary-60,rt-60,177.0,167.0-191.0,87.0,85.0-88.0,-90.0,8.700000000000001,False,B better,10,10
+campaign cooled,ct_p99.99_us,voluntary-cooled,rt-cooled,179.0,173.5-185.5,87.0,87.0-89.5,-92.0,8.700000000000001,False,B better,20,20
+campaign throttled 70,ct_p99.99_us,voluntary-throttled,rt-throttled,185.0,180.0-198.5,88.0,88.0-89.0,-97.0,8.700000000000001,False,B better,20,20
+E4,ros_wake_us_p99.9,voluntary-60,rt-60,88.4915,87.80250000000001-97.57,71.5865,70.94200000000001-72.1725,-16.905,7.3065,False,B better,10,10
+campaign cooled,ros_wake_us_p99.9,voluntary-cooled,rt-cooled,91.4555,89.8295-93.73400000000001,73.09700000000001,72.856-73.9615,-18.358499999999992,7.3065,False,B better,20,20
+campaign throttled 70,ros_wake_us_p99.9,voluntary-throttled,rt-throttled,88.8775,87.8835-91.093,72.90899999999999,72.4845-73.35300000000001,-15.968500000000006,7.3065,False,B better,20,20
+E4,la_absjitter_us_p99.9,voluntary-60,rt-60,104.5,103.25-118.0,84.0,83.25-86.25,-20.5,8.700000000000001,False,B better,10,10
+campaign cooled,la_absjitter_us_p99.9,voluntary-cooled,rt-cooled,109.25,107.25-110.75,87.5,87.0-88.5,-21.75,8.700000000000001,False,B better,20,20
+campaign throttled 70,la_absjitter_us_p99.9,voluntary-throttled,rt-throttled,105.0,103.5-107.75,86.5,86.0-87.0,-18.5,8.700000000000001,False,B better,20,20
+E4 throughput,bogo_s_cpu_p1,voluntary-60,rt-60,85.33500000000001,84.195-85.72,85.58,83.56-87.215,0.24499999999999034,11.929,True,no detectable difference,10,10
+E4 throughput,bogo_s_vm_p1,voluntary-60,rt-60,24543.845,23788.815000000002-24669.08,22554.864999999998,22262.655-22822.28,-1988.9800000000032,2675.5965,False,no detectable difference,10,10
+E4 throughput,bogo_s_iomix_p1,voluntary-60,rt-60,941.78,922.63-953.76,963.06,940.61-971.635,21.279999999999973,101.43,True,no detectable difference,10,10
+E4 throughput,bogo_s_cpu_p2,voluntary-60,rt-60,60.144999999999996,59.725-61.31,58.945,57.29-60.6,-1.1999999999999957,8.42,True,no detectable difference,10,10
+E4 throughput,bogo_s_vm_p2,voluntary-60,rt-60,17348.355,16950.75-17682.165,16851.824999999997,16738.795-16935.335,-496.5300000000025,2149.8160000000003,False,no detectable difference,10,10
+E4 throughput,bogo_s_iomix_p2,voluntary-60,rt-60,842.905,832.38-856.85,512.865,506.105-518.87,-330.03999999999996,58.5985,False,A better,10,10
+E4,ct_p99.99_us,preempt-60,rt-60,161.0,149.0-174.0,87.0,85.0-88.0,-74.0,8.700000000000001,False,B better,10,10
+campaign cooled,ct_p99.99_us,preempt-cooled,rt-cooled,170.0,166.0-178.0,87.0,87.0-89.5,-83.0,8.700000000000001,False,B better,20,20
+campaign throttled 70,ct_p99.99_us,preempt-throttled,rt-throttled,177.0,171.0-182.5,88.0,88.0-89.0,-89.0,8.700000000000001,False,B better,20,20
+E4,ros_wake_us_p99.9,preempt-60,rt-60,80.655,77.1985-86.9325,71.5865,70.94200000000001-72.1725,-9.0685,7.3065,False,B better,10,10
+campaign cooled,ros_wake_us_p99.9,preempt-cooled,rt-cooled,79.69149999999999,78.37100000000001-81.501,73.09700000000001,72.856-73.9615,-6.594499999999982,7.3065,False,no detectable difference,20,20
+campaign throttled 70,ros_wake_us_p99.9,preempt-throttled,rt-throttled,80.46350000000001,78.939-81.241,72.90899999999999,72.4845-73.35300000000001,-7.554500000000019,7.3065,False,B better,20,20
+E4,la_absjitter_us_p99.9,preempt-60,rt-60,97.0,93.0-102.25,84.0,83.25-86.25,-13.0,8.700000000000001,False,B better,10,10
+campaign cooled,la_absjitter_us_p99.9,preempt-cooled,rt-cooled,99.25,97.75-100.75,87.5,87.0-88.5,-11.75,8.700000000000001,False,B better,20,20
+campaign throttled 70,la_absjitter_us_p99.9,preempt-throttled,rt-throttled,98.5,96.5-100.5,86.5,86.0-87.0,-12.0,8.700000000000001,False,B better,20,20
+E4 throughput,bogo_s_cpu_p1,preempt-60,rt-60,84.42,83.25999999999999-85.17,85.58,83.56-87.215,1.1599999999999966,11.929,True,no detectable difference,10,10
+E4 throughput,bogo_s_vm_p1,preempt-60,rt-60,24302.61,23574.565000000002-24674.93,22554.864999999998,22262.655-22822.28,-1747.7450000000026,2675.5965,False,no detectable difference,10,10
+E4 throughput,bogo_s_iomix_p1,preempt-60,rt-60,937.1949999999999,930.51-947.52,963.06,940.61-971.635,25.86500000000001,101.43,True,no detectable difference,10,10
+E4 throughput,bogo_s_cpu_p2,preempt-60,rt-60,60.53,58.36-62.205,58.945,57.29-60.6,-1.5850000000000009,8.42,True,no detectable difference,10,10
+E4 throughput,bogo_s_vm_p2,preempt-60,rt-60,17562.684999999998,17160.16-18187.18,16851.824999999997,16738.795-16935.335,-710.8600000000006,2149.8160000000003,False,no detectable difference,10,10
+E4 throughput,bogo_s_iomix_p2,preempt-60,rt-60,838.395,826.9-845.23,512.865,506.105-518.87,-325.53,58.5985,False,A better,10,10
+shift 70 -> E4 (descriptive),ct_p99.99_us,voluntary-throttled70,voluntary-60,185.0,180.0-198.5,177.0,167.0-191.0,-8.0,8.700000000000001,True,descriptive,20,10
+shift 70 -> E4 (descriptive),ros_wake_us_p99.9,voluntary-throttled70,voluntary-60,88.8775,87.8835-91.093,88.4915,87.80250000000001-97.57,-0.3859999999999957,7.3065,True,descriptive,20,10
+shift 70 -> E4 (descriptive),la_absjitter_us_p99.9,voluntary-throttled70,voluntary-60,105.0,103.5-107.75,104.5,103.25-118.0,-0.5,8.700000000000001,True,descriptive,20,10
+shift 70 -> E4 (descriptive),ct_p99.99_us,preempt-throttled70,preempt-60,177.0,171.0-182.5,161.0,149.0-174.0,-16.0,8.700000000000001,True,descriptive,20,10
+shift 70 -> E4 (descriptive),ros_wake_us_p99.9,preempt-throttled70,preempt-60,80.46350000000001,78.939-81.241,80.655,77.1985-86.9325,0.19149999999999068,7.3065,True,descriptive,20,10
+shift 70 -> E4 (descriptive),la_absjitter_us_p99.9,preempt-throttled70,preempt-60,98.5,96.5-100.5,97.0,93.0-102.25,-1.5,8.700000000000001,True,descriptive,20,10
+shift 70 -> E4 (descriptive),ct_p99.99_us,rt-throttled70,rt-60,88.0,88.0-89.0,87.0,85.0-88.0,-1.0,8.700000000000001,True,descriptive,20,10
+shift 70 -> E4 (descriptive),ct_p99.99_us,k612-e2-throttled70,rt-60,87.0,86.0-89.0,87.0,85.0-88.0,0.0,8.700000000000001,True,descriptive,10,10
+shift 70 -> E4 (descriptive),ros_wake_us_p99.9,rt-throttled70,rt-60,72.90899999999999,72.4845-73.35300000000001,71.5865,70.94200000000001-72.1725,-1.322499999999991,7.3065,False,descriptive,20,10
+shift 70 -> E4 (descriptive),ros_wake_us_p99.9,k612-e2-throttled70,rt-60,72.263,71.651-72.898,71.5865,70.94200000000001-72.1725,-0.6765000000000043,7.3065,True,descriptive,10,10
+shift 70 -> E4 (descriptive),la_absjitter_us_p99.9,rt-throttled70,rt-60,86.5,86.0-87.0,84.0,83.25-86.25,-2.5,8.700000000000001,True,descriptive,20,10
+shift 70 -> E4 (descriptive),la_absjitter_us_p99.9,k612-e2-throttled70,rt-60,85.5,84.75-86.0,84.0,83.25-86.25,-1.5,8.700000000000001,True,descriptive,10,10

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "PREEMPT_RT on a Raspberry Pi 5 under a ROS 2 control loop: code and analysis"
+type: software
+authors:
+  - family-names: "Ranjan"
+    given-names: "Akkshar"
+    affiliation: "Vellore Institute of Technology"
+license: MIT
+repository-code: "https://github.com/Akkshar/preempt-rt-ros2"
+references:
+  - type: data
+    title: "PREEMPT_RT on a Raspberry Pi 5 under a ROS 2 control loop: raw measurement data"
+    authors:
+      - family-names: "Ranjan"
+        given-names: "Akkshar"
+    license: CC-BY-4.0
+    publisher:
+      name: Zenodo
+    doi: "10.5281/zenodo.24939353"

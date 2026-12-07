@@ -1,0 +1,3 @@
+{"block": "pilot-handshake-1", "kernel": "6.12.105-preempt-v2+", "conditions": ["cooled"],
+ "reps": 2, "seed": 1, "ambient_c": null, "logic_analyser": true,
+ "note": "Deviation D1 test (READY/go handshake), 60 s phases, harness copy /opt/rtstudy/harness-handshake. Checks on the real Pi: go file in /tmp seen by the systemd unit, go command quoting over ssh, grace_actual_s = 150 when polls work, analyser armed from the go answer. Not study data."}

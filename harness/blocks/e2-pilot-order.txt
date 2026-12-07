@@ -1,0 +1,2 @@
+harness/blocks/e2-pilot-k612-1.json
+harness/blocks/e2-pilot-k66-1.json

@@ -1,0 +1,4 @@
+harness/blocks/e2-k66-cooled-3.json
+harness/blocks/e2-k612-cooled-3.json
+harness/blocks/e2-k612-cooled-4.json
+harness/blocks/e2-k66-cooled-4.json

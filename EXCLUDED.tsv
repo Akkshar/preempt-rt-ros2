@@ -1,0 +1,39 @@
+path	files	reason	sha256
+data/raw/stick-recovery/nvme-user-data	1	Tier 1: cloud-init user data of the recovery system; holds account details and an SSH public key	c621f3220f1380bb939a3081b281325bf122b6709be301e6f8a3f7b6942dbb9c
+data/raw/stick-recovery/ubuntu.img.xz	1	listed in stick-recovery/SHA256SUMS but never committed to the private repository	790652faeb4f61ce7bb12f5cb61734595c61d3cd882915b8b5f9918106c80d37
+data/raw/x86-e1-2026-11-29/final-check-20261129T032122/journal-this-boot.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	84864f555b23a9b07d33a0d5032e5fbbd71759a742b945aded3ee6e64ff840e8
+data/raw/x86-final-2026-11-22/final-check-20261122T022512/journal-this-boot.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	72645255e355d9d943d107668168f5676e20cfb421a94725163da3fb97e07e06
+data/raw/x86-kexec-start-2026-11-28/inspect-20261129T024626/journal-boot-1.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	05101b5225faf648249882fced575b63caa4edb983a455f9f8d35e94e0fb962f
+data/raw/x86-kexec-start-2026-11-28/inspect-20261129T024626/journal-boot-2.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	4decc110a9d8238954b36d71ead5fbe304a903b372979f4726340851e4f4c3c3
+data/raw/x86-kexec-start-2026-11-28/inspect-20261129T024626/journal-boot0.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	b54b592ec3e16426fa238dda564392bace4fefc0bf251966e7b00d40de39fa78
+data/raw/x86-kexec-start-2026-11-28/inspect-20261129T024626/kernel-boot-1.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	6f5af563da5634ed0a9d5ed70c0f485e04f7368fe7ecb4b48a1047ba7154850e
+data/raw/x86-kexec-start-2026-11-28/inspect-20261129T024626/kernel-boot-2.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	0cbbdbde3d522778b121461f997b918f09350cd0a02d22ed016945fbf1c9f0b6
+data/raw/x86-kexec-start-2026-11-28/inspect-20261129T024626/kernel-boot0.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	06840f82c1d487390a2e6a670908bbe3b8c7013a8fe54ed6eaf13732d7834ae3
+data/raw/x86-setup-2026-11-22/collect-20261121T201215/journal-boot-1.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	44784c5e63457f91ca9a9e5f3a10eb7d9c0a73aafc6c57f06ae001a9b75d29ed
+data/raw/x86-setup-2026-11-22/collect-20261121T201215/journal-boot-2.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	1ecbe90f89319ceec43227d6708a12cecb2c7ee827b437e52ce343de3fcb848c
+data/raw/x86-setup-2026-11-22/collect-20261121T201215/journal-boot-3.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	7bfb07e2175fdd90e6ac4753db1270b7f49617acb44d99c3f02bfeb0296f8f82
+data/raw/x86-setup-2026-11-22/collect-20261121T201215/kernel-boot-1.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	1d4e6de383dc4573c97dbd12bccc581b5dfecf50b4da0069e0448337597490f5
+data/raw/x86-setup-2026-11-22/collect-20261121T201215/kernel-boot-2.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	fbe0c4330cea42d97033cb1a80672cc133deaf006089a1c18628fc53ef9427aa
+data/raw/x86-setup-2026-11-22/collect-20261121T201215/kernel-boot-3.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	ed6db2051df92e03faa29dbbab31fcd3d604188cb2caf8e843ab1706f0aa87b0
+data/raw/x86-setup-2026-11-22/dryrun-now-x86-20261121T201318/journal-this-boot.txt	1	Tier 1: x86 boot journal; holds the Wi-Fi network name, access-point MAC addresses and USB serial numbers	94110d2e11f22aa53ab9e4b62aa23a74ecc1b50ac978b7842f15295b1ed61c4c
+.claude/	21	assistant configuration and working notes (private)	-
+CLAUDE.md	1	assistant configuration and working notes (private)	-
+notebook/	167	lab notebook (private working notes)	-
+setup/tests/test-charge-cap.sh	1	laptop battery maintenance written after E1; not part of the study	-
+setup/x86-charge-cap.sh	1	laptop battery maintenance written after E1; not part of the study	-
+paper/abstract.md	1	manuscript drafts; private until the paper is published	-
+paper/conclusion.md	1	manuscript drafts; private until the paper is published	-
+paper/discussion.md	1	manuscript drafts; private until the paper is published	-
+paper/introduction.md	1	manuscript drafts; private until the paper is published	-
+paper/method.md	1	manuscript drafts; private until the paper is published	-
+paper/paper.pdf	1	manuscript drafts; private until the paper is published	-
+paper/paper.tex	1	manuscript drafts; private until the paper is published	-
+paper/related-work.md	1	manuscript drafts; private until the paper is published	-
+paper/results.md	1	manuscript drafts; private until the paper is published	-
+paper/ieee-access/	3	manuscript sources; private until the paper is published	-
+paper/journal/	16	manuscript sources; private until the paper is published	-
+.obsidian/	3	notebook app settings (private)	-
+paper/journal-extension-plan.md	1	planning notes (private)	-
+paper/litreview-notes.md	1	planning notes (private)	-
+paper/proposal.md	1	planning notes (private)	-
+paper/x86-replication-plan.md	1	planning notes (private)	-

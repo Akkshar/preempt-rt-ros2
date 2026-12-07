@@ -1,0 +1,17 @@
+Data licence
+
+Copyright (c) 2026 Akkshar Ranjan
+
+The data of this study are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): the raw data (data/raw/, published on Zenodo),
+the derived data (data/derived/), the checksum lists (data/checksums/,
+SHA256SUMS-release.txt) and the kernel build records under kernel/ (configurations,
+build logs, source commits, toolchains, package checksums).
+
+Summary: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exception: kernel/x86/ubuntu-config-6.8.0-146-generic.gz is Ubuntu's kernel
+configuration and keeps its original terms.
+
+The code in this repository is licensed separately under the MIT License (LICENSE).

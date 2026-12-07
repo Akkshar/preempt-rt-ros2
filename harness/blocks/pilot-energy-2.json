@@ -1,0 +1,13 @@
+{
+ "block": "pilot-energy-2",
+ "kernel": "6.12.105-rt-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 3,
+ "seed": 20261117,
+ "ambient_c": null,
+ "logic_analyser": false,
+ "require_clear_flags": true,
+ "note": "Energy re-pilot after deviation D3 (paper/energy-rule.md Amendment D3): 3 cooled runs on one kernel (RT, the kernel already booted), D2 watchdog (harness_sha256 fde481e0), every run starts with all throttle flags clear (campaign.py reboots the Pi if any is set), gates 1-4 checked with analysis/energy.py pilot pilot-energy-2 (committed before this block ran). Charger in the HAT Type-C for the whole block, analyser off. Room state at session start (user, 2026-11-17 ~12:57 IST): ceiling fan on, AC off, window closed. User asked to keep the laptop to light use and not touch the Pi or HAT."
+}

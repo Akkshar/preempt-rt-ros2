@@ -1,0 +1,3 @@
+{"block": "pilot-preheat-throttled-1", "kernel": "6.12.105-rt-v2+", "conditions": ["throttled"],
+ "reps": 1, "seed": 1, "ambient_c": null, "logic_analyser": true,
+ "note": "Confirmation run before the freeze: temp_limit=70 in config.txt, PREHEAT_THROTTLED=1 (heat under load with the fan stopped until the first thermal flag, then measure), GRACE_S=150 with capped cool-down polls (campaign.py e61da04), full HAT stack with charger, matrixprod + iomix profile, 2 x 600 s, attended, rebooted first. Questions: both phases throttled; pre-heat works on the Pi; grace fix holds; analyser complete."}

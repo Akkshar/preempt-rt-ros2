@@ -1,0 +1,12 @@
+{
+ "block": "e2-k612-throttled-2",
+ "kernel": "6.12.105-rt-v2+",
+ "conditions": [
+  "throttled"
+ ],
+ "reps": 5,
+ "seed": 20261126,
+ "ambient_c": null,
+ "logic_analyser": true,
+ "note": "E2 (paper/e2-patch-rule.md), throttled, sub-block 2 of 2 for this kernel (5 VALID runs; reduced option, 10 per kernel), order K66 K612 K612 K66. Attended: fan stopped, temp_limit=70, pre-heat, reboot before each run. Frozen params (params.env unchanged), harness D5 (switch-kernel.sh knows e2), full HAT stack with charger in the HAT Type-C, logic analyser on, same validity checks and re-runs as the campaign."
+}

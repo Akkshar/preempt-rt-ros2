@@ -1,0 +1,4 @@
+VALID: {'runs': 140, 'uv_before': 0, 'uv_after': 0, 'flags_missing': 0}
+not VALID: {'runs': 13, 'uv_before': 0, 'uv_after': 0, 'flags_missing': 1}
+runs with any under-voltage bit:
+none

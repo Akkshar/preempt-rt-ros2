@@ -1,0 +1,11 @@
+# v2 kernels: boot check on the Pi 5 testbed, 2026-10-10 (laptop clock ~15:40 IST)
+# Power: official USB-C supply, UPS HAT removed (cell imbalance, see data/raw/ups-hat/).
+# Installed with kernel/install-v2.sh (tarball sha256 verified against kernel/<model>/v2/tarball.sha256);
+# switched with harness/switch-kernel.sh; checked over SSH after each reboot.
+# Pi wall clock was ~2 days behind (no NTP: hotspot SSID changed), so uname -v build dates read Oct 8.
+rt         6.12.105-rt-v2+ #4 SMP PREEMPT_RT      root=/dev/nvme0n1p2  nvme_drops=0 undervolt=0 failed_units=0 wlan0=present
+preempt    6.12.105-preempt-v2+ #5 SMP PREEMPT    root=/dev/nvme0n1p2  nvme_drops=0 undervolt=0 failed_units=0 wlan0=present
+voluntary  6.12.105-voluntary-v2+ #6 SMP          root=/dev/nvme0n1p2  nvme_drops=0 undervolt=0 failed_units=0 wlan0=present
+# wlan0 note: the rootfs still holds the decompressed brcmfmac firmware from the 2026-09-21
+# manual fix, so wlan0 appearing does not by itself prove FW_LOADER_COMPRESS_ZSTD is used.
+# Left booted on: rt-v2.

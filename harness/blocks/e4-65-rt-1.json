@@ -1,0 +1,13 @@
+{
+ "block": "e4-65-rt-1",
+ "kernel": "6.12.105-rt-v2+",
+ "conditions": [
+  "throttled"
+ ],
+ "reps": 5,
+ "seed": 20261129,
+ "ambient_c": null,
+ "logic_analyser": true,
+ "temp_limit_c": 65,
+ "note": "E4 main (paper/e4-throttling-rule.md), throttled at temp_limit=65, sub-block 1 of 2 for this kernel (5 VALID runs), order ABC CBA (A = RT, B = PREEMPT, C = VOLUNTARY), night 1. Attended. fan stopped, pre-heat to the first thermal flag, reboot before each run; params-e4-65.env (params.env with only TEMP_LIMIT_C=65), harness folder /opt/rtstudy/harness-e4-65; full HAT stack with charger in the HAT Type-C, logic analyser on, same validity checks and re-runs as the campaign."
+}

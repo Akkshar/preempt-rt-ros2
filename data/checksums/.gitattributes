@@ -1,0 +1,2 @@
+# Checksum lists are stored byte-for-byte: CRLF would break sha256sum -c.
+* -text

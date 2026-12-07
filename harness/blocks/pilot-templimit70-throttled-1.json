@@ -1,0 +1,3 @@
+{"block": "pilot-templimit70-throttled-1", "kernel": "6.12.105-rt-v2+", "conditions": ["throttled"],
+ "reps": 1, "seed": 1, "ambient_c": null, "logic_analyser": true,
+ "note": "temp_limit test (user option b, 2026-10-21): /boot/firmware/config.txt temp_limit=70 (default 85), full HAT stack with charger, repo harness at the chosen profile (matrixprod + iomix, cpu-load 100), 2 x 600 s, fan stopped, attended, rebooted first. Question: does lowering the firmware limit produce real throttling (ARM clock below 2400 MHz, thermal flags) inside the 85 C safety bound, and does the SoC hold near 70 C?"}

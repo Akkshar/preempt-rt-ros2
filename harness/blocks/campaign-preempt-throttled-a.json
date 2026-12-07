@@ -1,0 +1,12 @@
+{
+ "block": "campaign-preempt-throttled-a",
+ "kernel": "6.12.105-preempt-v2+",
+ "conditions": [
+  "throttled"
+ ],
+ "reps": 10,
+ "seed": 20261107,
+ "ambient_c": null,
+ "logic_analyser": true,
+ "note": "Main campaign (Phase D), preempt kernel, throttled condition, half a of 20 valid runs (10 + 10, halves on different days so ambient drift does not align with one kernel). Frozen params (tag params-frozen-2026-10-21), full HAT stack with charger connected. Attended: fan stopped, temp_limit=70, pre-heat, reboot before each run."
+}

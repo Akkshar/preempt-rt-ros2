@@ -1,0 +1,90 @@
+block,run_id,status,condition,samples,rpm_median,share_ge_split,temp_median_C,temp_max_C
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-001-20261021T144833Z,VALID,cooled,1962,8324.0,0.0,59.5,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-002-20261021T151347Z,VALID,cooled,1970,8328.0,0.0,60.6,64.45
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-003-20261021T153918Z,INVALID analyser capture incomplete,cooled,1975,8337,0.0,60.05,62.8
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-004-20261021T160503Z,VALID,cooled,1969,8337,0.001,60.05,63.35
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-005-20261021T163033Z,INVALID analyser capture incomplete,cooled,1968,8349.0,0.0,60.05,63.35
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-006-20261021T165600Z,INVALID analyser capture incomplete,cooled,1985,8340,0.0,60.6,64.45
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-007-20261021T172130Z,VALID,cooled,1974,8326.0,0.0,60.6,63.9
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-008-20261021T174700Z,INVALID analyser capture incomplete,cooled,1972,8344.0,0.0,60.05,63.9
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-009-20261021T181239Z,VALID,cooled,1980,8342.0,0.0,60.6,64.45
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-010-20261021T183820Z,VALID,cooled,1971,8342,0.0,60.05,63.35
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-011-20261021T190425Z,VALID,cooled,1975,8324,0.0,59.5,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-012-20261021T192955Z,VALID,cooled,1970,8314.0,0.0,58.95,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-013-20261021T195515Z,VALID,cooled,1975,8314,0.0,59.5,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-014-20261021T202024Z,VALID,cooled,1973,8314,0.001,58.95,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-015-20261021T204534Z,VALID,cooled,1976,8310.0,0.0,59.5,63.35
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-016-20261021T211044Z,VALID,cooled,1965,8310,0.0,58.95,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-017-20261021T213624Z,VALID,cooled,1974,8305.0,0.001,58.4,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-018-20261021T220133Z,VALID,cooled,1972,8307.0,0.0,58.4,61.7
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-019-20261021T222648Z,VALID,cooled,1967,8301,0.0,58.4,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-020-20261021T225153Z,VALID,cooled,1963,8305,0.0,58.4,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-021-20261021T231708Z,VALID,cooled,1965,8307,0.0,58.4,62.25
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-022-20261021T234234Z,VALID,cooled,1973,8301,0.0,58.4,61.7
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-023-20261022T000733Z,VALID,cooled,1976,8298.0,0.0,58.4,61.7
+baseline-rt-cooled-1,baseline-rt-cooled-1-cooled-024-20261022T003248Z,VALID,cooled,1960,8289.0,0.0,57.85,61.15
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-001-20261022T010210Z,VALID,cooled,1287,8278,0.001,57.3,61.7
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-002-20261022T012644Z,VALID,cooled,1290,8844.0,0.902,57.3,62.25
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-003-20261022T015213Z,VALID,cooled,1285,8262,0.0,58.4,62.25
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-004-20261022T021732Z,VALID,cooled,1279,8278,0.0,57.85,61.15
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-005-20261022T024257Z,VALID,cooled,1251,8291,0.0,57.85,62.25
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-006-20261022T030812Z,VALID,cooled,1266,8282.0,0.0,58.4,62.25
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-007-20261022T033326Z,VALID,cooled,1306,8294.0,0.0,58.4,62.25
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-008-20261022T035850Z,VALID,cooled,1288,8291.0,0.0,58.4,62.25
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-009-20261022T042439Z,VALID,cooled,1258,8296.0,0.0,58.4,62.25
+campaign-preempt-cooled-a,campaign-preempt-cooled-a-cooled-010-20261022T045023Z,VALID,cooled,1289,8303,0.0,58.4,62.25
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-001-20261022T161304Z,INVALID analyser capture incomplete,cooled,1290,8249.0,0.001,57.3,61.15
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-002-20261022T163844Z,VALID,cooled,1287,8255,0.0,57.3,61.15
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-003-20261022T170344Z,VALID,cooled,1280,8250.0,0.0,57.85,62.25
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-004-20261022T172819Z,VALID,cooled,1284,8257.0,0.0,57.85,61.15
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-005-20261022T175539Z,VALID,cooled,1261,8250,0.0,57.3,60.6
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-006-20261022T182014Z,VALID,cooled,1278,8839.0,1.0,56.2,60.05
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-007-20261022T184553Z,VALID,cooled,1281,8844,0.909,56.75,60.05
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-008-20261022T191028Z,INVALID laptop contacted the Pi during measurement,cooled,1276,8839.0,1.0,57.85,61.7
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-009-20261022T193504Z,VALID,cooled,1286,8232.0,0.002,57.85,63.9
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-010-20261022T200008Z,VALID,cooled,1274,8212.0,0.0,60.05,63.9
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-011-20261022T202613Z,VALID,cooled,1307,8219,0.0,59.5,63.35
+campaign-preempt-cooled-b,campaign-preempt-cooled-b-cooled-012-20261022T205233Z,VALID,cooled,1273,8053,0.0,60.6,64.45
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-001-20261022T120018Z,VALID,cooled,1972,8190.0,0.001,59.5,62.8
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-002-20261022T122453Z,VALID,cooled,1968,8264.0,0.0,58.4,62.25
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-003-20261022T125019Z,VALID,cooled,1956,8257.0,0.0,58.95,62.25
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-004-20261022T131511Z,VALID,cooled,1959,8257,0.003,58.4,62.25
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-005-20261022T134031Z,VALID,cooled,1978,8257.0,0.0,58.95,62.25
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-006-20261022T140555Z,VALID,cooled,1965,8253,0.0,58.4,61.7
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-007-20261022T143105Z,VALID,cooled,1960,8262.0,0.0,58.4,62.25
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-008-20261022T145620Z,VALID,cooled,1972,8269.0,0.0,58.4,62.25
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-009-20261022T152130Z,VALID,cooled,1964,8271.0,0.0,58.95,61.7
+campaign-rt-cooled-a,campaign-rt-cooled-a-cooled-010-20261022T154640Z,VALID,cooled,1965,8846,0.709,57.3,60.05
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-001-20261024T005503Z,VALID,cooled,1969,8221,0.001,57.3,60.6
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-002-20261024T011938Z,VALID,cooled,1971,8210,0.001,57.85,61.7
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-003-20261024T014438Z,VALID,cooled,1964,8187.0,0.0,57.85,61.15
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-004-20261024T020914Z,VALID,cooled,1954,8815.0,0.996,56.75,60.05
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-005-20261024T023414Z,VALID,cooled,1968,8176.0,0.0,58.4,62.25
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-006-20261024T025854Z,VALID,cooled,1962,8214.0,0.0,57.85,61.15
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-007-20261024T032410Z,VALID,cooled,1959,8815,0.95,56.75,60.6
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-008-20261024T034900Z,VALID,cooled,1967,8769,0.627,57.3,60.05
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-009-20261024T041410Z,VALID,cooled,1976,8181.0,0.0,57.85,60.6
+campaign-rt-cooled-b,campaign-rt-cooled-b-cooled-010-20261024T043846Z,VALID,cooled,1959,8201,0.023,58.4,61.7
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-001-20261022T051801Z,VALID,cooled,1343,8303,0.0,58.95,62.25
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-002-20261022T054236Z,VALID,cooled,1329,8298,0.0,58.4,62.8
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-003-20261022T060746Z,VALID,cooled,1370,8312.0,0.0,58.4,62.25
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-004-20261022T063310Z,VALID,cooled,1361,8319,0.0,58.4,61.15
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-005-20261022T065825Z,VALID,cooled,1350,8324.0,0.0,58.4,62.25
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-006-20261022T072350Z,VALID,cooled,1348,8321.0,0.0,58.4,62.25
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-007-20261022T074906Z,VALID,cooled,1348,8321.0,0.0,58.4,62.25
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-008-20261022T081426Z,VALID,cooled,1354,8314.0,0.0,58.4,62.8
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-009-20261022T083946Z,VALID,cooled,1370,8298.0,0.0,58.95,62.25
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-010-20261022T090525Z,"INVALID throttle flag in cooled condition (run flags=0xe000e, throttled_after=0xe0008)",cooled,1347,8865,0.805,57.3,71.05
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-011-20261022T093036Z,"INVALID throttle flag in cooled condition (run flags=0xe, throttled_after=0xe0000)",cooled,1338,8201.0,0.0,67.2,71.05
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-012-20261022T101937Z,ABORTED exit code 143 before completion,cooled,,,,,
+campaign-voluntary-cooled-a,campaign-voluntary-cooled-a-cooled-013-20261022T111436Z,VALID,cooled,1364,8274.0,0.0,57.85,61.7
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-001-20261023T204714Z,VALID,cooled,1345,8250,0.001,56.75,60.05
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-002-20261023T211149Z,VALID,cooled,1341,8259,0.001,56.75,60.05
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-003-20261023T213629Z,VALID,cooled,1335,8259,0.0,56.75,60.05
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-004-20261023T220104Z,VALID,cooled,1374,8259.0,0.001,56.2,59.5
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-005-20261023T222539Z,VALID,cooled,1333,8862,1.0,55.65,60.05
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-006-20261023T225019Z,VALID,cooled,1372,8248.0,0.0,56.2,60.6
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-007-20261023T231454Z,VALID,cooled,1357,8232,0.006,56.75,60.05
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-008-20261023T233934Z,VALID,cooled,1320,8223.0,0.0,56.75,60.6
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-009-20261024T000409Z,VALID,cooled,1334,8205.0,0.0,57.3,60.6
+campaign-voluntary-cooled-b,campaign-voluntary-cooled-b-cooled-010-20261024T002904Z,VALID,cooled,1344,8230.0,0.001,56.75,61.15

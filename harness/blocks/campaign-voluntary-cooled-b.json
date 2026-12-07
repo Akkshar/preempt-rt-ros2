@@ -1,0 +1,12 @@
+{
+ "block": "campaign-voluntary-cooled-b",
+ "kernel": "6.12.105-voluntary-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 10,
+ "seed": 20261110,
+ "ambient_c": null,
+ "logic_analyser": true,
+ "note": "Main campaign (Phase D), voluntary kernel, cooled condition, half b of 20 valid runs (10 + 10, halves on different days so ambient drift does not align with one kernel). Frozen params (tag params-frozen-2026-10-21), full HAT stack with charger connected. May run unattended."
+}

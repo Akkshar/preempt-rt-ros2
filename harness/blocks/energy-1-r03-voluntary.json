@@ -1,0 +1,12 @@
+{
+ "block": "energy-1-r03-voluntary",
+ "kernel": "6.12.105-voluntary-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 1,
+ "seed": 1,
+ "ambient_c": null,
+ "logic_analyser": false,
+ "note": "Energy block energy-1 (paper/energy-rule.md, AGREED 2026-10-29), round 3 of 10, position 2 of 3 (order rt/voluntary/preempt). D2 harness (harness_sha256 fde481e0), charger in the HAT Type-C, cooled, analyser off. Run with harness/chain.py --round-size 3. Room state per session in data/raw/energy-1-sessions/room-log.csv. Not comparable with the campaign. May run unattended."
+}

@@ -1,0 +1,3 @@
+{"block": "baseline-rt-cooled-1", "kernel": "6.12.105-rt-v2+", "conditions": ["cooled"],
+ "reps": 20, "seed": 20261021, "ambient_c": null, "logic_analyser": true,
+ "note": "Phase C baseline (proposal week 5): 20 valid runs, PREEMPT_RT kernel, cooled condition only, frozen params, full stack (UPS HAT with charger connected). Purpose: characterise run-to-run noise before any comparison. Unattended overnight run approved by the user 2026-10-21."}

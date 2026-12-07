@@ -1,0 +1,5 @@
+block baseline-rt-cooled-1: 24 runs, 20 VALID (rule: >= 20)
+ct_p99.99_us: n=20 mean=87.450 sd=3.677 CV=4.21 % (max 10 %) -> ok
+ros_wake_us_p99.9: n=20 mean=72.880 sd=0.949 CV=1.30 % (max 10 %) -> ok
+la_absjitter_us_p99.9: n=20 mean=87.000 sd=1.192 CV=1.37 % (max 10 %) -> ok
+GATE: PASS

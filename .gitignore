@@ -1,0 +1,33 @@
+# Kernel source trees and build output live in WSL (~/rt-study), never here.
+# If one ever lands in the repo by accident, keep it out of git.
+linux/
+*.img
+*.img.xz
+vmlinuz*
+Image
+*.dtb
+*.dtbo
+modules/
+
+# Editor and OS noise
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+
+# Python analysis scratch
+__pycache__/
+*.pyc
+.venv/
+
+# Never ignore anything under data/raw - raw data is sacred
+!data/raw/**
+paper/figures/
+paper/figures-ieee/
+
+# campaign.py clean-stop request (harness/STOP), never committed
+harness/STOP
+
+# Obsidian (vault = repo root): keep shared config, drop per-device UI state
+.obsidian/workspace*.json
+.obsidian/cache

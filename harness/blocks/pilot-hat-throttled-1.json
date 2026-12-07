@@ -1,0 +1,3 @@
+{"block": "pilot-hat-throttled-1", "kernel": "6.12.105-rt-v2+", "conditions": ["throttled"],
+ "reps": 1, "seed": 1, "ambient_c": null, "logic_analyser": true,
+ "note": "Final pilot on the full stack: UPS HAT fitted (cells rebalanced 2026-10-20), charger connected, repo harness at the chosen profile (matrixprod + iomix, cpu-load 100), 2 x 600 s, fan stopped, attended, Pi rebooted first so sticky flags are clear. Questions: does the HAT-on stack reach real throttling (clock reduction) below 85 C; under-voltage under load; message loss; analyser."}

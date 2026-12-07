@@ -1,0 +1,13 @@
+{
+ "block": "energy-2-r10-voluntary",
+ "kernel": "6.12.105-voluntary-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 1,
+ "seed": 1,
+ "ambient_c": null,
+ "logic_analyser": false,
+ "require_clear_flags": true,
+ "note": "Energy block energy-2 (paper/energy-rule.md, AGREED 2026-10-29, with Amendment D3), round 10 of 10, position 1 of 3 (order voluntary/preempt/rt). Replaces energy-1 (stopped 2026-11-17; under-voltage, see D3). Every run starts with all throttle flags clear (require_clear_flags). D2 harness (harness_sha256 fde481e0), charger in the HAT Type-C, cooled, analyser off. Qualified by pilot-energy-2 (gates 1-4 PASS). Run with harness/chain.py --round-size 3. Room state per session in data/raw/energy-2-sessions/room-log.csv. Not comparable with the campaign. May run unattended."
+}

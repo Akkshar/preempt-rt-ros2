@@ -1,0 +1,12 @@
+{
+ "block": "e5a-a-1",
+ "kernel": "6.12.105-rt-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 5,
+ "seed": 20261202,
+ "ambient_c": null,
+ "logic_analyser": true,
+ "note": "E5a main, ABBA, sub-block 1 of 2 for arm A (5 VALID runs). E5a (paper/e5a-isolation-rule.md), RT kernel, cooled. Arm A (reference): default command line, LOOP_CPU empty, deployed harness. Frozen load and checks; full HAT stack with charger in the HAT Type-C, logic analyser on, same validity checks and re-runs as the campaign. May run unattended."
+}

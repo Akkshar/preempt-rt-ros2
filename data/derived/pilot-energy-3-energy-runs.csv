@@ -1,0 +1,4 @@
+block,run_id,status,kernel,sys_power_W_mean,sys_power_W_p1,sys_power_W_p2,pack_power_share,sys_energy_J,bogo_s_cpu_p1,temp_max_C,fan_rpm_median,throttled_flags_seen,model,harness_sha256,throttled_before,throttled_after,uv_now_samples,d2,J_per_cpu_bogo_op_p1
+pilot-energy-3,pilot-energy-3-cooled-001-20261118T165753Z,VALID,6.12.105-voluntary-v2+,,,,,,116.47,62.25,8361,0x0,voluntary,fde481e0f29b8dca8dede017f9d140152d92ec557cb30204d10d7285fc802ddd,0x0,0x0,0,False,
+pilot-energy-3,pilot-energy-3-cooled-002-20261118T172228Z,VALID,6.12.105-voluntary-v2+,,,,,,116.68,62.8,8391,0x0,voluntary,fde481e0f29b8dca8dede017f9d140152d92ec557cb30204d10d7285fc802ddd,0x0,0x0,0,False,
+pilot-energy-3,pilot-energy-3-cooled-003-20261118T174738Z,VALID,6.12.105-voluntary-v2+,,,,,,116.27,62.25,8947,0x0,voluntary,fde481e0f29b8dca8dede017f9d140152d92ec557cb30204d10d7285fc802ddd,0x0,0x0,0,False,

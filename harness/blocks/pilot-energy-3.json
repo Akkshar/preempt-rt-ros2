@@ -1,0 +1,13 @@
+{
+ "block": "pilot-energy-3",
+ "kernel": "6.12.105-voluntary-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 3,
+ "seed": 20261118,
+ "ambient_c": null,
+ "logic_analyser": false,
+ "require_clear_flags": true,
+ "note": "Energy re-pilot after the 2026-11-18 HAT pogo-pin realignment (5 V fix: data/raw/ups-hat/2026-11-18_diag-5v-after-reseat-2). Qualifies the stack in its new contact state before block energy-3. 3 cooled runs on VOLUNTARY (the kernel already booted, and the one that failed in energy-2), D2 watchdog (harness_sha256 fde481e0), D3 on (require_clear_flags), gates 1-4 via analysis/energy.py pilot pilot-energy-3. Charger in the HAT Type-C, analyser off. Room state at session start (user, 2026-11-18 ~22:23 IST): ceiling fan on, AC off, window closed. Laptop on light use."
+}

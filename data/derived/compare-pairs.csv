@@ -1,0 +1,91 @@
+question,check,metric,A,B,A_median,A_ci,B_median,B_ci,B_minus_A,threshold,cis_overlap,outcome,n_A,n_B
+RQ1,,ct_p99.99_us,voluntary-cooled,preempt-cooled,179.0,173.5-185.5,170.0,166.0-178.0,-9.0,8.700000000000001,True,no detectable difference,20,20
+RQ1,,ros_wake_us_p99.9,voluntary-cooled,preempt-cooled,91.4555,89.8295-93.73400000000001,79.69149999999999,78.37100000000001-81.501,-11.76400000000001,7.3065,False,B better,20,20
+RQ1,,la_absjitter_us_p99.9,voluntary-cooled,preempt-cooled,109.25,107.25-110.75,99.25,97.75-100.75,-10.0,8.700000000000001,False,B better,20,20
+RQ2,,bogo_s_cpu_p1,voluntary-cooled,preempt-cooled,115.28999999999999,114.94-115.68,115.645,114.85-116.28,0.355000000000004,11.929,True,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,voluntary-cooled,preempt-cooled,28505.085,28425.95-28916.1,28391.525,28026.114999999998-28403.625,-113.55999999999767,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,voluntary-cooled,preempt-cooled,964.1,954.715-970.495,957.5550000000001,916.37-970.98,-6.544999999999959,101.43,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,voluntary-cooled,preempt-cooled,86.06,85.21000000000001-86.645,86.03,85.315-86.545,-0.030000000000001137,8.42,True,no detectable difference,20,20
+RQ2,,bogo_s_vm_p2,voluntary-cooled,preempt-cooled,22064.465,21904.525-22720.065,21934.455,21897.72-22381.585,-130.0099999999984,2149.8160000000003,True,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,voluntary-cooled,preempt-cooled,858.365,836.925-868.49,854.37,832.395-869.63,-3.9950000000000045,58.5985,True,no detectable difference,20,20
+RQ1,,ct_p99.99_us,voluntary-cooled,rt-cooled,179.0,173.5-185.5,87.0,87.0-89.5,-92.0,8.700000000000001,False,B better,20,20
+RQ1,,ros_wake_us_p99.9,voluntary-cooled,rt-cooled,91.4555,89.8295-93.73400000000001,73.09700000000001,72.856-73.9615,-18.358499999999992,7.3065,False,B better,20,20
+RQ1,,la_absjitter_us_p99.9,voluntary-cooled,rt-cooled,109.25,107.25-110.75,87.5,87.0-88.5,-21.75,8.700000000000001,False,B better,20,20
+RQ2,,bogo_s_cpu_p1,voluntary-cooled,rt-cooled,115.28999999999999,114.94-115.68,119.105,118.24000000000001-119.41499999999999,3.815000000000012,11.929,False,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,voluntary-cooled,rt-cooled,28505.085,28425.95-28916.1,26862.525,26445.65-27200.89,-1642.5599999999977,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,voluntary-cooled,rt-cooled,964.1,954.715-970.495,967.27,939.095-994.7850000000001,3.169999999999959,101.43,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,voluntary-cooled,rt-cooled,86.06,85.21000000000001-86.645,84.16,83.795-84.28999999999999,-1.9000000000000057,8.42,False,no detectable difference,20,20
+RQ2,,bogo_s_vm_p2,voluntary-cooled,rt-cooled,22064.465,21904.525-22720.065,21640.07,21250.77-21715.739999999998,-424.39500000000044,2149.8160000000003,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,voluntary-cooled,rt-cooled,858.365,836.925-868.49,554.105,541.225-562.3050000000001,-304.26,58.5985,False,A better,20,20
+RQ1,,ct_p99.99_us,preempt-cooled,rt-cooled,170.0,166.0-178.0,87.0,87.0-89.5,-83.0,8.700000000000001,False,B better,20,20
+RQ1,,ros_wake_us_p99.9,preempt-cooled,rt-cooled,79.69149999999999,78.37100000000001-81.501,73.09700000000001,72.856-73.9615,-6.594499999999982,7.3065,False,no detectable difference,20,20
+RQ1,,la_absjitter_us_p99.9,preempt-cooled,rt-cooled,99.25,97.75-100.75,87.5,87.0-88.5,-11.75,8.700000000000001,False,B better,20,20
+RQ2,,bogo_s_cpu_p1,preempt-cooled,rt-cooled,115.645,114.85-116.28,119.105,118.24000000000001-119.41499999999999,3.460000000000008,11.929,False,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,preempt-cooled,rt-cooled,28391.525,28026.114999999998-28403.625,26862.525,26445.65-27200.89,-1529.0,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,preempt-cooled,rt-cooled,957.5550000000001,916.37-970.98,967.27,939.095-994.7850000000001,9.714999999999918,101.43,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,preempt-cooled,rt-cooled,86.03,85.315-86.545,84.16,83.795-84.28999999999999,-1.8700000000000045,8.42,False,no detectable difference,20,20
+RQ2,,bogo_s_vm_p2,preempt-cooled,rt-cooled,21934.455,21897.72-22381.585,21640.07,21250.77-21715.739999999998,-294.38500000000204,2149.8160000000003,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,preempt-cooled,rt-cooled,854.37,832.395-869.63,554.105,541.225-562.3050000000001,-300.265,58.5985,False,A better,20,20
+RQ1,,ct_p99.99_us,voluntary-throttled,preempt-throttled,185.0,180.0-198.5,177.0,171.0-182.5,-8.0,8.700000000000001,True,no detectable difference,20,20
+RQ1,,ros_wake_us_p99.9,voluntary-throttled,preempt-throttled,88.8775,87.8835-91.093,80.46350000000001,78.939-81.241,-8.413999999999987,7.3065,False,B better,20,20
+RQ1,,la_absjitter_us_p99.9,voluntary-throttled,preempt-throttled,105.0,103.5-107.75,98.5,96.5-100.5,-6.5,8.700000000000001,False,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p1,voluntary-throttled,preempt-throttled,104.335,103.705-106.66,105.6,104.16-106.395,1.2650000000000006,11.929,True,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,voluntary-throttled,preempt-throttled,27314.895,27220.85-27381.815000000002,27189.765,26838.055-27273.065,-125.13000000000102,2675.5965,True,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,voluntary-throttled,preempt-throttled,895.38,876.27-908.665,894.985,880.4300000000001-904.505,-0.3949999999999818,101.43,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,voluntary-throttled,preempt-throttled,75.39,74.33000000000001-76.995,76.1,75.28999999999999-76.775,0.7099999999999937,8.42,True,no detectable difference,20,20
+RQ2,,bogo_s_vm_p2,voluntary-throttled,preempt-throttled,20414.489999999998,20140.33-20533.614999999998,20564.405,20362.760000000002-20831.0,149.91500000000087,2149.8160000000003,True,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,voluntary-throttled,preempt-throttled,825.9549999999999,817.085-836.7249999999999,805.81,798.03-811.9649999999999,-20.144999999999982,58.5985,False,no detectable difference,20,20
+RQ1,,ct_p99.99_us,voluntary-throttled,rt-throttled,185.0,180.0-198.5,88.0,88.0-89.0,-97.0,8.700000000000001,False,B better,20,20
+RQ1,,ros_wake_us_p99.9,voluntary-throttled,rt-throttled,88.8775,87.8835-91.093,72.90899999999999,72.4845-73.35300000000001,-15.968500000000006,7.3065,False,B better,20,20
+RQ1,,la_absjitter_us_p99.9,voluntary-throttled,rt-throttled,105.0,103.5-107.75,86.5,86.0-87.0,-18.5,8.700000000000001,False,B better,20,20
+RQ2,,bogo_s_cpu_p1,voluntary-throttled,rt-throttled,104.335,103.705-106.66,104.92500000000001,103.13499999999999-107.845,0.5900000000000176,11.929,True,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,voluntary-throttled,rt-throttled,27314.895,27220.85-27381.815000000002,25246.045,24881.050000000003-25480.035000000003,-2068.850000000002,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,voluntary-throttled,rt-throttled,895.38,876.27-908.665,915.36,891.555-928.8199999999999,19.980000000000018,101.43,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,voluntary-throttled,rt-throttled,75.39,74.33000000000001-76.995,72.585,71.63-74.485,-2.805000000000007,8.42,True,no detectable difference,20,20
+RQ2,,bogo_s_vm_p2,voluntary-throttled,rt-throttled,20414.489999999998,20140.33-20533.614999999998,19540.025,19366.44-19676.775,-874.4649999999965,2149.8160000000003,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,voluntary-throttled,rt-throttled,825.9549999999999,817.085-836.7249999999999,524.86,519.3050000000001-533.0699999999999,-301.0949999999999,58.5985,False,A better,20,20
+RQ1,,ct_p99.99_us,preempt-throttled,rt-throttled,177.0,171.0-182.5,88.0,88.0-89.0,-89.0,8.700000000000001,False,B better,20,20
+RQ1,,ros_wake_us_p99.9,preempt-throttled,rt-throttled,80.46350000000001,78.939-81.241,72.90899999999999,72.4845-73.35300000000001,-7.554500000000019,7.3065,False,B better,20,20
+RQ1,,la_absjitter_us_p99.9,preempt-throttled,rt-throttled,98.5,96.5-100.5,86.5,86.0-87.0,-12.0,8.700000000000001,False,B better,20,20
+RQ2,,bogo_s_cpu_p1,preempt-throttled,rt-throttled,105.6,104.16-106.395,104.92500000000001,103.13499999999999-107.845,-0.674999999999983,11.929,True,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,preempt-throttled,rt-throttled,27189.765,26838.055-27273.065,25246.045,24881.050000000003-25480.035000000003,-1943.7200000000012,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,preempt-throttled,rt-throttled,894.985,880.4300000000001-904.505,915.36,891.555-928.8199999999999,20.375,101.43,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,preempt-throttled,rt-throttled,76.1,75.28999999999999-76.775,72.585,71.63-74.485,-3.5150000000000006,8.42,False,no detectable difference,20,20
+RQ2,,bogo_s_vm_p2,preempt-throttled,rt-throttled,20564.405,20362.760000000002-20831.0,19540.025,19366.44-19676.775,-1024.3799999999974,2149.8160000000003,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,preempt-throttled,rt-throttled,805.81,798.03-811.9649999999999,524.86,519.3050000000001-533.0699999999999,-280.94999999999993,58.5985,False,A better,20,20
+RQ3,,ct_p99.99_us,voluntary-cooled,voluntary-throttled,179.0,173.5-185.5,185.0,180.0-198.5,6.0,8.700000000000001,True,no detectable difference,20,20
+RQ3,,ros_wake_us_p99.9,voluntary-cooled,voluntary-throttled,91.4555,89.8295-93.73400000000001,88.8775,87.8835-91.093,-2.578000000000003,7.3065,True,no detectable difference,20,20
+RQ3,,la_absjitter_us_p99.9,voluntary-cooled,voluntary-throttled,109.25,107.25-110.75,105.0,103.5-107.75,-4.25,8.700000000000001,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p1,voluntary-cooled,voluntary-throttled,115.28999999999999,114.94-115.68,104.335,103.705-106.66,-10.954999999999998,11.929,False,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,voluntary-cooled,voluntary-throttled,28505.085,28425.95-28916.1,27314.895,27220.85-27381.815000000002,-1190.1899999999987,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,voluntary-cooled,voluntary-throttled,964.1,954.715-970.495,895.38,876.27-908.665,-68.72000000000003,101.43,False,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,voluntary-cooled,voluntary-throttled,86.06,85.21000000000001-86.645,75.39,74.33000000000001-76.995,-10.670000000000002,8.42,False,A better,20,20
+RQ2,,bogo_s_vm_p2,voluntary-cooled,voluntary-throttled,22064.465,21904.525-22720.065,20414.489999999998,20140.33-20533.614999999998,-1649.9750000000022,2149.8160000000003,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,voluntary-cooled,voluntary-throttled,858.365,836.925-868.49,825.9549999999999,817.085-836.7249999999999,-32.41000000000008,58.5985,False,no detectable difference,20,20
+RQ3,,ct_p99.99_us,preempt-cooled,preempt-throttled,170.0,166.0-178.0,177.0,171.0-182.5,7.0,8.700000000000001,True,no detectable difference,20,20
+RQ3,,ros_wake_us_p99.9,preempt-cooled,preempt-throttled,79.69149999999999,78.37100000000001-81.501,80.46350000000001,78.939-81.241,0.7720000000000198,7.3065,True,no detectable difference,20,20
+RQ3,,la_absjitter_us_p99.9,preempt-cooled,preempt-throttled,99.25,97.75-100.75,98.5,96.5-100.5,-0.75,8.700000000000001,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p1,preempt-cooled,preempt-throttled,115.645,114.85-116.28,105.6,104.16-106.395,-10.045000000000002,11.929,False,no detectable difference,20,20
+RQ2,,bogo_s_vm_p1,preempt-cooled,preempt-throttled,28391.525,28026.114999999998-28403.625,27189.765,26838.055-27273.065,-1201.760000000002,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,preempt-cooled,preempt-throttled,957.5550000000001,916.37-970.98,894.985,880.4300000000001-904.505,-62.57000000000005,101.43,False,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,preempt-cooled,preempt-throttled,86.03,85.315-86.545,76.1,75.28999999999999-76.775,-9.930000000000007,8.42,False,A better,20,20
+RQ2,,bogo_s_vm_p2,preempt-cooled,preempt-throttled,21934.455,21897.72-22381.585,20564.405,20362.760000000002-20831.0,-1370.050000000003,2149.8160000000003,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,preempt-cooled,preempt-throttled,854.37,832.395-869.63,805.81,798.03-811.9649999999999,-48.56000000000006,58.5985,False,no detectable difference,20,20
+RQ3,,ct_p99.99_us,rt-cooled,rt-throttled,87.0,87.0-89.5,88.0,88.0-89.0,1.0,8.700000000000001,True,no detectable difference,20,20
+RQ3,,ros_wake_us_p99.9,rt-cooled,rt-throttled,73.09700000000001,72.856-73.9615,72.90899999999999,72.4845-73.35300000000001,-0.1880000000000166,7.3065,True,no detectable difference,20,20
+RQ3,,la_absjitter_us_p99.9,rt-cooled,rt-throttled,87.5,87.0-88.5,86.5,86.0-87.0,-1.0,8.700000000000001,True,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p1,rt-cooled,rt-throttled,119.105,118.24000000000001-119.41499999999999,104.92500000000001,103.13499999999999-107.845,-14.179999999999993,11.929,False,A better,20,20
+RQ2,,bogo_s_vm_p1,rt-cooled,rt-throttled,26862.525,26445.65-27200.89,25246.045,24881.050000000003-25480.035000000003,-1616.4800000000032,2675.5965,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p1,rt-cooled,rt-throttled,967.27,939.095-994.7850000000001,915.36,891.555-928.8199999999999,-51.90999999999997,101.43,False,no detectable difference,20,20
+RQ2,,bogo_s_cpu_p2,rt-cooled,rt-throttled,84.16,83.795-84.28999999999999,72.585,71.63-74.485,-11.575000000000003,8.42,False,A better,20,20
+RQ2,,bogo_s_vm_p2,rt-cooled,rt-throttled,21640.07,21250.77-21715.739999999998,19540.025,19366.44-19676.775,-2100.0449999999983,2149.8160000000003,False,no detectable difference,20,20
+RQ2,,bogo_s_iomix_p2,rt-cooled,rt-throttled,554.105,541.225-562.3050000000001,524.86,519.3050000000001-533.0699999999999,-29.245000000000005,58.5985,False,no detectable difference,20,20
+sensitivity,low-fan runs only,ct_p99.99_us,voluntary-cooled,preempt-cooled,179.0,172.0-186.0,170.0,166.0-181.0,-9.0,8.700000000000001,True,no detectable difference,19,17
+sensitivity,low-fan runs only,ros_wake_us_p99.9,voluntary-cooled,preempt-cooled,91.419,89.592-93.572,79.779,78.583-81.78,-11.64,7.3065,False,B better,19,17
+sensitivity,low-fan runs only,la_absjitter_us_p99.9,voluntary-cooled,preempt-cooled,109.5,107.0-111.0,99.0,97.5-100.5,-10.5,8.700000000000001,False,B better,19,17
+sensitivity,low-fan runs only,ct_p99.99_us,voluntary-cooled,rt-cooled,179.0,172.0-186.0,87.0,86.5-89.0,-92.0,8.700000000000001,False,B better,19,16
+sensitivity,low-fan runs only,ros_wake_us_p99.9,voluntary-cooled,rt-cooled,91.419,89.592-93.572,73.134,72.939-74.046,-18.284999999999997,7.3065,False,B better,19,16
+sensitivity,low-fan runs only,la_absjitter_us_p99.9,voluntary-cooled,rt-cooled,109.5,107.0-111.0,87.5,87.0-88.5,-22.0,8.700000000000001,False,B better,19,16
+sensitivity,low-fan runs only,ct_p99.99_us,preempt-cooled,rt-cooled,170.0,166.0-181.0,87.0,86.5-89.0,-83.0,8.700000000000001,False,B better,17,16
+sensitivity,low-fan runs only,ros_wake_us_p99.9,preempt-cooled,rt-cooled,79.779,78.583-81.78,73.134,72.939-74.046,-6.644999999999996,7.3065,False,no detectable difference,17,16
+sensitivity,low-fan runs only,la_absjitter_us_p99.9,preempt-cooled,rt-cooled,99.0,97.5-100.5,87.5,87.0-88.5,-11.5,8.700000000000001,False,B better,17,16

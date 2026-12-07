@@ -1,0 +1,12 @@
+{
+ "block": "pilot-energy-1",
+ "kernel": "6.12.105-preempt-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 3,
+ "seed": 20261116,
+ "ambient_c": null,
+ "logic_analyser": false,
+ "note": "Energy pilot (paper/energy-rule.md pilot gate): 3 cooled runs on one kernel (PREEMPT, the kernel already booted), D2 watchdog (harness_sha256 fde481e0), charger in the HAT Type-C for the whole block, analyser off. Gates checked with analysis/energy.py pilot (committed a8b1642 before this block ran). [location] room; not comparable with the campaign. May run unattended. Room state at session start (user, 2026-11-16 ~20:10 IST): ceiling fan on, AC off, window closed. Stack photographed by the user before the start."
+}

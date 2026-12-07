@@ -1,0 +1,13 @@
+{
+ "block": "pilot-energy-pmic-1",
+ "kernel": "6.12.105-rt-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 3,
+ "seed": 20261119,
+ "ambient_c": null,
+ "logic_analyser": false,
+ "require_clear_flags": true,
+ "note": "Energy pilot under deviation D4 (paper/energy-rule.md, PMIC rail power): 3 cooled runs on RT (the kernel booted after the iomix check), watchdog with pmic.csv, D3 clear-start on, gates 1-4 via analysis/energy.py pilot --source pmic pilot-energy-pmic-1. HAT gauge absent (expected under D4). Analyser off. Watchdog deployed 2026-11-19 (harness_sha256 dab65867). Room state at session start (user, 2026-11-19 ~16:10 IST, \"Same room\"): ceiling fan on, AC off, window closed. Laptop on light use, no gaming."
+}

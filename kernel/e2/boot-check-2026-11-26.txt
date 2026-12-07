@@ -1,0 +1,30 @@
+# E2 gate 2 (paper/e2-patch-rule.md): K66 boot check on the Pi 5 testbed, 2026-11-26 ~16:58 IST.
+# Installed with kernel/install-e2.sh (tarball sha256 verified against kernel/e2/tarball.sha256) into /boot/firmware/e2/;
+# first boot via tryboot (sudo reboot '0 tryboot'; systemd 255 rejects 'systemctl reboot ARG'), config.txt unchanged.
+# Checks run by the scratch script e2gate2.sh over SSH as user; sudo -n only for vcgencmd and the 10 s loop test (user-approved in chat).
+# The loop throws and exits non-zero if GPIO line 27 cannot be requested (workloads/ros2_loop/src/loop_node.cpp:96), so loop_exit=0 with 10000 cycles means the line was requested.
+# The final gpioinfo line failed only because of its own syntax (libgpiod 1.6 has no -c); it is not a check.
+# Result: PASS.
+# E2 gate 2 boot check, 2026-11-26T11:28:57+00:00 (Pi clock, UTC)
+uname_r=6.6.78-rt51-e2+
+uname_v=#1 SMP PREEMPT_RT Wed Nov 25 21:25:30 UTC 2026
+booted_via=1 (chosen/bootloader/tryboot, 1 = tryboot)
+root=/dev/nvme0n1p2
+nvme_drops=0
+undervolt_log=0
+throttled=throttled=0x0
+failed_units=0
+wlan0=present
+kernel_log_errors=0
+preempt_rt_sysfs=1
+governor=ondemand
+--- ROS 2 loop test (10 s, FIFO $LOOP_PRIO, GPIO $GPIO_CHIP_LABEL line $GPIO_LINE, frozen params.env)
+loop_exit=0
+sink_exit=0
+loop_rows=10000 sink_rows=10000
+loop_log:
+  loop_node: 10000 cycles written to /tmp/e2g2.c10Q/loop.csv; hand-offs dropped (ring full): 0
+sink_log:
+  sink_node: 10000 messages, 0 overflowed, written to /tmp/e2g2.c10Q/sink.csv
+gpio line after test: gpioinfo: invalid option -- 'c'
+gpioinfo: try gpioinfo --help

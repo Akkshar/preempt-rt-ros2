@@ -1,0 +1,12 @@
+[Unit]
+Description=x86 replication sequencer (one measurement run per boot; idle unless ACTIVE is set)
+After=multi-user.target
+ConditionPathExists=/var/lib/rtstudy-x86/seq/ACTIVE
+
+[Service]
+Type=oneshot
+ExecStart=/opt/rtstudy/harness-x86/seq-x86.sh
+TimeoutStartSec=infinity
+
+[Install]
+WantedBy=multi-user.target

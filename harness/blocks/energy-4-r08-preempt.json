@@ -1,0 +1,13 @@
+{
+ "block": "energy-4-r08-preempt",
+ "kernel": "6.12.105-preempt-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 1,
+ "seed": 1,
+ "ambient_c": null,
+ "logic_analyser": false,
+ "require_clear_flags": true,
+ "note": "Energy block energy-4 under deviation D4 (PMIC rail power; paper/energy-rule.md), round 8 of 10, position 1 of 3 (order preempt/rt/voluntary). D3 clear-start on. Qualified by pilot-energy-pmic-1. Run with harness/chain.py --round-size 3. Room state per session in data/raw/energy-4-sessions/room-log.csv. Analyse with analysis/energy.py block --source pmic --glob 'energy-4-r*'. Not comparable with the campaign or with D2 (HAT) power. May run unattended."
+}

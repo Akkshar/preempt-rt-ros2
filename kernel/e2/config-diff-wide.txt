@@ -1,0 +1,15 @@
+matched keys: 6.12 23, 6.6 23
+--- wider: set options (=y/=m/values) differing in scheduling/timer/RCU/cpufreq/cpuidle/irq areas
+< CONFIG_FTRACE_SYSCALLS=y
+> CONFIG_GENERIC_ARCH_NUMA_EMULATION=y
+< CONFIG_GENERIC_IRQ_KEXEC_CLEAR_VM_FORWARD=y
+< CONFIG_GROUP_SCHED_WEIGHT=y
+> CONFIG_HAVE_KVM_IRQFD=y
+< CONFIG_IRQ_MSI_LIB=y
+< CONFIG_NEED_TASKS_RCU=y
+< CONFIG_NUMA_EMU=y
+< CONFIG_NUMA_MEMBLKS=y
+> CONFIG_NUMA_EMULATION=y
+< CONFIG_USER_STACKTRACE_SUPPORT=y
+(wider diff lines: 11)
+total set options: 6.12 3936, 6.6 3804

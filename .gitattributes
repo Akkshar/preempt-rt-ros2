@@ -1,0 +1,12 @@
+# Scripts run inside WSL/the Pi. CRLF breaks bash - force LF.
+*.sh text eol=lf
+* text=auto
+# Raw data and kernel provenance are stored byte-for-byte (checksums must survive checkout).
+data/raw/** -text
+kernel/*/v*/** -text
+# Everything deployed to the Pi is LF (params.env is sourced by bash).
+harness/** text eol=lf
+workloads/** text eol=lf
+analysis/** text eol=lf
+kernel/x86/*/v*/** -text
+setup/** text eol=lf

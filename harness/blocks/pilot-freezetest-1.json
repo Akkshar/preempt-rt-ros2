@@ -1,0 +1,3 @@
+{"block": "pilot-freezetest-1", "kernel": "6.12.105-rt-v2+", "conditions": ["throttled", "cooled"],
+ "reps": 1, "seed": 1, "ambient_c": null, "logic_analyser": true,
+ "note": "Pre-freeze harness test, 60 s phases: campaign.py reboot before a throttled run when sticky thermal flags are set (they are, from pilot-preheat-throttled-1), run.sh temp_limit check (TEMP_LIMIT_C=70), pre-heat, GRACE_S=150. Not study data."}

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ros2_loop</name>
+  <version>0.1.0</version>
+  <description>Fixed-period control loop + sink for the PREEMPT_RT Pi 5 study: wake latency, period jitter, publish-to-subscribe latency, GPIO toggle per cycle.</description>
+  <!-- TODO before publishing: real maintainer name and address. -->
+  <maintainer email="maintainer@example.invalid">user</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

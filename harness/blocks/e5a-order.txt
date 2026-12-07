@@ -1,0 +1,4 @@
+harness/blocks/e5a-a-1.json
+harness/blocks/e5a-b-1.json
+harness/blocks/e5a-b-2.json
+harness/blocks/e5a-a-2.json

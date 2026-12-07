@@ -1,0 +1,3 @@
+{"block": "pilot-coolingcheck-1", "kernel": "6.12.105-voluntary-v2+", "conditions": ["cooled"],
+ "reps": 1, "seed": 1, "ambient_c": null, "logic_analyser": true,
+ "note": "Cooling check after campaign-voluntary-cooled-a runs 10-11 hit the 70 C limit in the cooled condition (2026-10-22 from ~14:49 IST; room AC and fan had been off since 11:40). Room AC and fan back on, HAT on, Pi rebooted. Short cooled run (60 s phases, harness-freezetest copy = frozen settings except phase length). Compare cool-down time, phase means and peak with the morning runs (cool-down 35-75 s, phase-2 mean ~59-60 C, peak ~62 C)."}

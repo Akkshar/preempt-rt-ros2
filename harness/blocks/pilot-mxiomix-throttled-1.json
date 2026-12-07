@@ -1,0 +1,3 @@
+{"block": "pilot-mxiomix-throttled-1", "kernel": "6.12.105-rt-v2+", "conditions": ["throttled"],
+ "reps": 1, "seed": 1, "ambient_c": null, "logic_analyser": true,
+ "note": "Stress-profile pre-pilot, HAT removed (provisional). Profile: --cpu 4 --cpu-load 100 --cpu-method matrixprod --vm 1 --vm-bytes 256M --iomix 1 --temp-path /var/tmp; 2 x 600 s; fan stopped. Question: does a fixed cpu method reach the first thermal flag well before the 1071 s seen with --cpu-method all (pilot-stress100-throttled-1)? Decides whether throttled runs need a pre-heat."}

@@ -1,0 +1,13 @@
+{
+ "block": "e5a-b-1",
+ "kernel": "6.12.105-rt-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 5,
+ "seed": 20261202,
+ "ambient_c": null,
+ "logic_analyser": true,
+ "loop_cpu": 3,
+ "note": "E5a main, ABBA, sub-block 1 of 2 for arm B (5 VALID runs). E5a (paper/e5a-isolation-rule.md), RT kernel, cooled. Arm B (tuned): isolcpus=domain,managed_irq,3 irqaffinity=0-2, loop thread pinned to CPU 3; params-e5a.env (params.env with only LOOP_CPU=3), harness folder /opt/rtstudy/harness-e5a. Frozen load and checks; full HAT stack with charger in the HAT Type-C, logic analyser on, same validity checks and re-runs as the campaign. May run unattended."
+}

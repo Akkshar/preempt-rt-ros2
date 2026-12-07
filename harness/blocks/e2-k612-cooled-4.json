@@ -1,0 +1,12 @@
+{
+ "block": "e2-k612-cooled-4",
+ "kernel": "6.12.105-rt-v2+",
+ "conditions": [
+  "cooled"
+ ],
+ "reps": 5,
+ "seed": 20261126,
+ "ambient_c": null,
+ "logic_analyser": true,
+ "note": "E2 (paper/e2-patch-rule.md), cooled, sub-block 4 of 4 for this kernel (5 VALID runs), second half of the ABBA BAAB order (A = K612, B = K66). May run unattended. Frozen params (params.env unchanged), harness D5 (switch-kernel.sh knows e2), full HAT stack with charger in the HAT Type-C, logic analyser on, same validity checks and re-runs as the campaign."
+}

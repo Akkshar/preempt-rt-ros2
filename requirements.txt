@@ -1,0 +1,3 @@
+# Only analysis/figures.py needs a package outside the standard library.
+# The regeneration check used python3-matplotlib 3.6.3 (Ubuntu 24.04).
+matplotlib==3.6.3
